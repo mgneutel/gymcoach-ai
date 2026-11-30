@@ -16,4 +16,4 @@ Large trained model/weight files (`.keras` and `.h5`) and the image dataset (`Im
 - **Local setup:** Download `bicep_curl_4classes_cnn.keras` and `squat_2classes_cnn.keras` into `pc/models/` before running the Streamlit application.
 
 ## Documentation
-See `docs/Relatório_Projeto_final_AAIB_70675_70616.pdf` (in Portuguese) and `docs/README.md` for full details on architecture, dataset acquisition, CNN training and validation, usage instructions, limitations, and future work.# gymcoach-ai
+See `docs/Relatório_Projeto_final_AAIB_70675_70616.pdf` (in Portuguese) and `docs/README.md` for full details on architecture, dataset acquisition, CNN training and validation, usage instructions and limitations.
